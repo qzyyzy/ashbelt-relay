@@ -1,6 +1,8 @@
 # Ashbelt Relay 灰带中继 v3 · 霓虹义体
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-ffb454)
+[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/qzyyzy/ashbelt-relay/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/qzyyzy/ashbelt-relay/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
 
 Original offline open-world courier adventure for desktop Chrome. Explore 8 neon zones on foot or by hoverbike, follow the minimap route across landmarks, recover relay coils, take side errands, fight with a 3-hit combo / bow / skill / roll, level up and equip gear, auto-save in localStorage, and face the Cable Warden at the Central Spire.
 
